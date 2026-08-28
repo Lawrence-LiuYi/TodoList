@@ -1,0 +1,495 @@
+{
+  "schema_version": "mimosa-task-review/v2",
+  "run_id": "20260828T042023454Z-28400-3edf46ecd53b",
+  "run_status": "inconclusive",
+  "errors": [
+    {
+      "stage": "candidate-select",
+      "target": "_smoke_test.py",
+      "reason": "changed_file_unreadable: observed changed file no longer exists or cannot be read"
+    },
+    {
+      "stage": "candidate-select",
+      "target": "_visual_check.py",
+      "reason": "changed_file_unreadable: observed changed file no longer exists or cannot be read"
+    },
+    {
+      "stage": "candidate-select",
+      "target": "_render_check.py",
+      "reason": "changed_file_unreadable: observed changed file no longer exists or cannot be read"
+    },
+    {
+      "stage": "candidate-select",
+      "target": "_debug_paint.py",
+      "reason": "changed_file_unreadable: observed changed file no longer exists or cannot be read"
+    },
+    {
+      "stage": "candidate-select",
+      "target": "_final_check.py",
+      "reason": "changed_file_unreadable: observed changed file no longer exists or cannot be read"
+    }
+  ],
+  "coverage": {
+    "schema_version": "mimosa-hook-coverage/v1",
+    "status": "partial",
+    "scope": "hook_observed_diff",
+    "baseline": {
+      "complete": true,
+      "captured_files": 22,
+      "candidate_limit": 5000,
+      "truncated": false,
+      "enumeration_error_count": 0,
+      "snapshot_error_count": 0,
+      "compensated_target_count": 17
+    },
+    "change_tracking": {
+      "touched_observed": 22,
+      "touched_retained": 22,
+      "truncated": false,
+      "bash_mutation": true,
+      "bash_discovered": 17,
+      "bash_discovery_limit": 80,
+      "bash_discovery_truncated": false
+    },
+    "candidates": {
+      "eligible_files": 17,
+      "selected_files": 17,
+      "limit": 20,
+      "truncated": false
+    },
+    "scanning": {
+      "required_files": 16,
+      "scanned_files": 16,
+      "skipped_files": 0,
+      "failed_files": 0,
+      "project_checks_required": 1,
+      "project_checks_completed": 1
+    },
+    "notification": {
+      "eligible_findings": 2,
+      "detailed_findings": 1,
+      "detail_limit": 3,
+      "truncated": true
+    },
+    "reason_counts": {
+      "changed_file_unreadable": 5,
+      "project_check_failed": 5
+    },
+    "reasons": [
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_smoke_test.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_visual_check.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_render_check.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_debug_paint.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_final_check.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_smoke_test.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_visual_check.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_render_check.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_debug_paint.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_final_check.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affects_completion": true
+      }
+    ],
+    "reasons_truncated": false
+  },
+  "generated_at": "2026-08-28T04:20:23.454Z",
+  "session_id": "sess_259b9ad6-ea29-453a-8df6-3f0907361e71",
+  "target": ".",
+  "revision": null,
+  "rules_version": "unavailable",
+  "diff_hash": "8e24a045a95a213625074d2b701133916999113e2c2afe56c865451e9f2cd642",
+  "diff": {
+    "algorithm": "sha256",
+    "changed_file_count": 17,
+    "changed_files": [
+      {
+        "file": "build.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 51
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "62783526b1511e594843c0efbaea1cb8308d540a603d39609c7484d291036973"
+      },
+      {
+        "file": "main.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 37
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "b174e93aa30ca4bade082677512f222d859b0fea020636c0d6d03ec2c20e9569"
+      },
+      {
+        "file": "requirements.txt",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 1
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "63a533dcf132561b4e964375508b2b96a3405a71c5c2f9e6e316c8461b34c4e7"
+      },
+      {
+        "file": "todolist/__init__.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 2
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "e8837f6ad35e949fa29c9e033c6ae2ad3696de5af0dbfb676fb3712ee5de06d7"
+      },
+      {
+        "file": "todolist/autostart.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 39
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "2ce64902445d6ce2e6fa1563a23017208b82f55385dd96ed86de611df778d073"
+      },
+      {
+        "file": "todolist/blur.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 55
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "df39a02b1d8a0eb394533c03424fb2cbd78ab383669a02be52af26b97036cd8d"
+      },
+      {
+        "file": "todolist/config.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 22
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "1ba045975b2e235496175469d9b99ba094ddae7e936479fb274456b9dd60374d"
+      },
+      {
+        "file": "todolist/hotkey.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 52
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "993032d3ed654936f11fc7b70b492d2323aac802dcf04a629e2e6c5726585fb6"
+      },
+      {
+        "file": "todolist/main_window.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 540
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "e8b50ec03785cb9a17bf062f1f4516e9c92e093475063b0f529f24afe61dfdd6"
+      },
+      {
+        "file": "todolist/storage.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 80
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "aa4434cc692e997ed45b5a2ee7d6bef122724b77174b27794fa0d1e8cdaf6b84"
+      },
+      {
+        "file": "todolist/theme.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 118
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "1e457af03978becefb2dd04e0befd6d6b4fb282478b9360c265492d220a38f31"
+      },
+      {
+        "file": "todolist/tray.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 79
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "c04ed30c222b24e3f54fd9b59f5f4a86f7ba4951610dd24addf0be9d6ebdc81d"
+      },
+      {
+        "file": "todolist/widgets/__init__.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 1
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "315c0b89c32c28edb92a03ffb5e18f898bd2735451e021441199ab77ed7a362f"
+      },
+      {
+        "file": "todolist/widgets/common.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 89
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "3a3aeef1ad719a0938ff5b4e2756ed56e00a2d3bcb725b6465c4d9da03e192f5"
+      },
+      {
+        "file": "todolist/widgets/header.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 77
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "c4c0150bee9525aa4402e5ffd263cb64522a04a986d00098d33dd7ac83e9bbb9"
+      },
+      {
+        "file": "todolist/widgets/task_item.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 356
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "3f5447ece669f94f88d11538a6afbc0ad0631ac72aa26f438712bc7cc4d9cb05"
+      },
+      {
+        "file": "todolist/widgets/task_list.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 209
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "e433f583357fbb8c982d0b64803e006ffef6489a468fbb77b0c04eee554900a4"
+      }
+    ]
+  },
+  "timing": {
+    "started_at": "2026-08-28T04:20:21.730Z",
+    "completed_at": "2026-08-28T04:20:23.454Z",
+    "duration_ms": 1724,
+    "measurement": "hook_wall_clock"
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "model_calls": 0,
+    "measurement": "known-zero"
+  },
+  "telemetry": {
+    "schemaVersion": "mimosa-gate-telemetry/v1",
+    "profile": "gate",
+    "operation": "Stop",
+    "outcome": "partial/INCONCLUSIVE",
+    "latencyMs": 1724,
+    "peakMemoryBytes": 129159168,
+    "memoryMeasurement": "max-observed-process-rss",
+    "scannedFiles": 16,
+    "cache": {
+      "hits": 0,
+      "misses": 0,
+      "measurement": "not-applicable"
+    },
+    "denyCount": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "total": 0,
+      "modelCalls": 0,
+      "measurement": "known-zero"
+    }
+  },
+  "finding_count": 2,
+  "rewake_finding_count": 1,
+  "evidence_boundary": {
+    "scan": "candidate",
+    "static_fix_verification": "observed_static_only",
+    "runtime_verification": "not_performed"
+  },
+  "finding_events": [
+    {
+      "finding_id": "mimosa-512a08a92bce53abd8d4be4d",
+      "file": "requirements.txt",
+      "line": 1,
+      "rule_id": "mimosa.supply.confusable-package-name",
+      "severity": "high",
+      "category": "manifest",
+      "status": "blocked",
+      "decision": "stop_rewake",
+      "at": "2026-08-28T04:20:23.454Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-af2acfff63731bc1e76f17a7",
+      "file": "requirements.txt",
+      "line": 1,
+      "rule_id": "mimosa.supply.unpinned-python-dependency",
+      "severity": "medium",
+      "category": "manifest",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-08-28T04:20:23.454Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98",
+        "runtime_oracle": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "mimosa-512a08a92bce53abd8d4be4d",
+      "file": "requirements.txt",
+      "line": 1,
+      "end_line": 1,
+      "rule_id": "mimosa.supply.confusable-package-name",
+      "severity": "high",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "blocked",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "requirements.txt",
+          "line": 1,
+          "evidence_hash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": true
+    },
+    {
+      "finding_id": "mimosa-af2acfff63731bc1e76f17a7",
+      "file": "requirements.txt",
+      "line": 1,
+      "end_line": 1,
+      "rule_id": "mimosa.supply.unpinned-python-dependency",
+      "severity": "medium",
+      "category": "manifest",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "requirements.txt",
+          "line": 1,
+          "evidence_hash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    }
+  ],
+  "artifacts": {
+    "immutable_report": ".mimosa/reports/task-review-sess_259b9ad6-ea29-453a-8df6-3f0907361e71-20260828T042023454Z-28400-3edf46ecd53b.json",
+    "latest_report": ".mimosa/reports/task-review-sess_259b9ad6-ea29-453a-8df6-3f0907361e71.json",
+    "history_summary": ".mimosa/history/run-20260828T042023454Z-28400-3edf46ecd53b.json"
+  }
+}

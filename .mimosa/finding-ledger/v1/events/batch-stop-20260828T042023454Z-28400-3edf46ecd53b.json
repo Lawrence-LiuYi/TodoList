@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20260828T042023454Z-28400-3edf46ecd53b",
+  "runId": "20260828T042023454Z-28400-3edf46ecd53b",
+  "runStatus": "inconclusive",
+  "coverage": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_smoke_test.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_visual_check.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_render_check.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_debug_paint.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "changed_file_unreadable",
+        "stage": "candidate-select",
+        "target": "_final_check.py",
+        "detail": "observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_smoke_test.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_visual_check.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_render_check.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_debug_paint.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "_final_check.py",
+        "detail": "changed_file_unreadable: observed changed file no longer exists or cannot be read",
+        "affectsCompletion": true
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": null,
+  "diffHash": "8e24a045a95a213625074d2b701133916999113e2c2afe56c865451e9f2cd642",
+  "rulesVersion": "unavailable",
+  "sessionHash": "63edad5a0f60cb4f53016b0fb5f0541f2132c5f3329dea5ed6c2297d56df0ebe",
+  "reportRef": ".mimosa/reports/task-review-sess_259b9ad6-ea29-453a-8df6-3f0907361e71-20260828T042023454Z-28400-3edf46ecd53b.json",
+  "events": [
+    {
+      "eventId": "hook-1a4bf9e92aed70ecf94ef0c944aa965a",
+      "findingId": "mimosa-512a08a92bce53abd8d4be4d",
+      "type": "finding_observed",
+      "at": "2026-08-28T04:20:23.454Z",
+      "identity": {
+        "projectRelativeFile": "requirements.txt",
+        "ruleId": "mimosa.supply.confusable-package-name",
+        "codeEvidenceHash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 1,
+      "endLine": 1,
+      "reasonCode": "observe",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98"
+      },
+      "sequence": 0
+    },
+    {
+      "eventId": "hook-628dfc939366f330b80892b8894a9cdd",
+      "findingId": "mimosa-af2acfff63731bc1e76f17a7",
+      "type": "finding_observed",
+      "at": "2026-08-28T04:20:23.454Z",
+      "identity": {
+        "projectRelativeFile": "requirements.txt",
+        "ruleId": "mimosa.supply.unpinned-python-dependency",
+        "codeEvidenceHash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 1,
+      "endLine": 1,
+      "reasonCode": "observe",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98"
+      },
+      "sequence": 1
+    }
+  ],
+  "observedFindingIds": [],
+  "verifiedFiles": [
+    {
+      "file": "todolist/config.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/storage.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/theme.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/blur.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/hotkey.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/autostart.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/widgets/__init__.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/widgets/common.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/widgets/header.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/widgets/task_item.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/widgets/task_list.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/main_window.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/tray.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "todolist/__init__.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "main.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "build.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    }
+  ],
+  "recordedAt": "2026-08-28T04:20:23.791Z"
+}

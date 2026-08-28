@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20260828T042023454Z-28400-3edf46ecd53b",
+  "runStatus": "inconclusive",
+  "errors": [
+    "candidate-select:_smoke_test.py: changed_file_unreadable: observed changed file no longer exists or cannot be read",
+    "candidate-select:_visual_check.py: changed_file_unreadable: observed changed file no longer exists or cannot be read",
+    "candidate-select:_render_check.py: changed_file_unreadable: observed changed file no longer exists or cannot be read",
+    "candidate-select:_debug_paint.py: changed_file_unreadable: observed changed file no longer exists or cannot be read",
+    "candidate-select:_final_check.py: changed_file_unreadable: observed changed file no longer exists or cannot be read"
+  ],
+  "target": ".",
+  "revision": null,
+  "diffHash": "8e24a045a95a213625074d2b701133916999113e2c2afe56c865451e9f2cd642",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-08-28T04:20:23.454Z",
+  "timing": {
+    "startedAt": "2026-08-28T04:20:21.730Z",
+    "completedAt": "2026-08-28T04:20:23.454Z",
+    "durationMs": 1724
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 2,
+    "bySeverity": {
+      "high": 1,
+      "medium": 1
+    },
+    "byStatus": {
+      "blocked": 1,
+      "candidate": 1
+    }
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "changed_file_unreadable": 5,
+      "project_check_failed": 5
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_259b9ad6-ea29-453a-8df6-3f0907361e71-20260828T042023454Z-28400-3edf46ecd53b.json"
+}

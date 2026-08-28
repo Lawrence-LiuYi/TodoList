@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-delivery-20260828T042023454Z-28400-3edf46ecd53b",
+  "runId": "20260828T042023454Z-28400-3edf46ecd53b",
+  "runStatus": "completed",
+  "coverage": {
+    "status": "complete",
+    "reasons": []
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "StopDelivery"
+  },
+  "revision": null,
+  "diffHash": "8e24a045a95a213625074d2b701133916999113e2c2afe56c865451e9f2cd642",
+  "rulesVersion": "unavailable",
+  "sessionHash": "63edad5a0f60cb4f53016b0fb5f0541f2132c5f3329dea5ed6c2297d56df0ebe",
+  "reportRef": ".mimosa/reports/task-review-sess_259b9ad6-ea29-453a-8df6-3f0907361e71-20260828T042023454Z-28400-3edf46ecd53b.json",
+  "events": [
+    {
+      "eventId": "hook-83f4f19df5d5d6c153fa5fe0c04db7b9",
+      "findingId": "mimosa-512a08a92bce53abd8d4be4d",
+      "type": "finding_blocked",
+      "at": "2026-08-28T04:20:23.811Z",
+      "identity": {
+        "projectRelativeFile": "requirements.txt",
+        "ruleId": "mimosa.supply.confusable-package-name",
+        "codeEvidenceHash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 1,
+      "endLine": 1,
+      "reasonCode": "stop_rewake",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "7081db3cef19b7a049f95f693e978f6f9761f498224b5061ac29223f01074c98"
+      },
+      "sequence": 0
+    }
+  ],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-08-28T04:20:24.172Z"
+}
